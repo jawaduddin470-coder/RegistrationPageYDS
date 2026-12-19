@@ -1,0 +1,81 @@
+/* ==========================================================================
+   YDS 2027 — Sovereign Editorial & Living Bicameral Chamber Design Tokens
+   ========================================================================== */
+
+:root {
+  /* RGB Channel Tokens for Tailwind Opacity Modifiers */
+  --rgb-ivory: 247 242 231;          /* #F7F2E7 */
+  --rgb-ivory-soft: 251 248 241;     /* #FBF8F1 */
+  --rgb-ivory-warm: 239 231 214;     /* #EFE7D6 */
+  --rgb-ivory-deep: 228 217 195;     /* #E4D9C3 */
+
+  --rgb-chamber-navy: 14 26 43;      /* #0E1A2B */
+  --rgb-chamber-midnight: 9 18 30;   /* #09121E */
+  --rgb-chamber-slate: 27 44 68;     /* #1B2C44 */
+
+  --rgb-loksabha: 15 81 50;          /* #0F5132 */
+  --rgb-loksabha-dark: 10 56 34;     /* #0A3822 */
+  --rgb-loksabha-tint: 233 243 238;  /* #E9F3EE */
+
+  --rgb-rajyasabha: 122 28 36;       /* #7A1C24 */
+  --rgb-rajyasabha-dark: 86 17 23;   /* #561117 */
+  --rgb-rajyasabha-tint: 247 234 235;/* #F7EAEB */
+
+  --rgb-sengol-gold: 198 155 75;     /* #C69B4B */
+  --rgb-sengol-light: 221 185 116;   /* #DDB974 */
+  --rgb-sengol-dark: 140 102 36;     /* #8C6624 */
+  --rgb-sengol-tint: 249 242 227;    /* #F9F2E3 */
+
+  --rgb-ink-primary: 20 32 50;       /* #142032 */
+  --rgb-ink-muted: 82 97 118;        /* #526176 */
+
+  /* Direct Color Aliases */
+  --color-ivory: #f7f2e7;
+  --color-ivory-soft: #fbf8f1;
+  --color-ivory-warm: #efe7d6;
+  --color-ivory-deep: #e4d9c3;
+
+  --color-chamber-navy: #0e1a2b;
+  --color-chamber-midnight: #09121e;
+  --color-chamber-slate: #1b2c44;
+
+  --color-loksabha: #0f5132;
+  --color-loksabha-dark: #0a3822;
+
+  --color-rajyasabha: #7a1c24;
+  --color-rajyasabha-dark: #561117;
+
+  --color-sengol-gold: #c69b4b;
+  --color-sengol-light: #ddb974;
+  --color-sengol-dark: #8c6624;
+
+  --color-ink-primary: #142032;
+  --color-ink-muted: #526176;
+
+  /* Radius Standards */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+
+  /* Elevation & Subtle Lighting */
+  --shadow-editorial:
+    0 1px 2px rgba(14, 26, 43, 0.04),
+    0 12px 32px -12px rgba(14, 26, 43, 0.1);
+  --shadow-chamber:
+    0 20px 50px -18px rgba(9, 18, 30, 0.48),
+    0 0 0 1px rgba(198, 155, 75, 0.16);
+  --shadow-gold-halo:
+    0 0 0 1px rgba(198, 155, 75, 0.45),
+    0 14px 32px -10px rgba(198, 155, 75, 0.28);
+  --shadow-glass:
+    0 10px 30px -12px rgba(14, 26, 43, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+
+  /* Animation Timing Tokens */
+  --ease-ceremonial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-swift: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 540ms;
+}
